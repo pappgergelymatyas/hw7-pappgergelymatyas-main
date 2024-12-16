@@ -11,3 +11,4 @@ def task8(input_lista, masodik_param):
     else:
         return 0
 pass
+#
